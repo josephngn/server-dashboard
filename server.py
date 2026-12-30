@@ -1,3 +1,4 @@
+#learned through freeCodeCamp
 from functools import partial
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 
