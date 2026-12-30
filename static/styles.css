@@ -10,7 +10,6 @@ body{
     gap: 1px;
     background-color: gray;
     height: 96vh;
-    /* padding: 2vh 2vw; */
 }
 .card{
     background-color: black;
